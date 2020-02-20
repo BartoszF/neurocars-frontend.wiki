@@ -11,7 +11,7 @@ It is web application, which allows you to train your neural network on how to d
 You, as a player, will have rating - it will be a number which will tell, how good driver you are.
 Such rating will allow you to submit your networks to various tournaments - these tournaments will be divided by rating. 
 Succeeding in tournaments will then increment league in which you (as a player) are.
-Leagues are denoted by letters (F, E,D ,C ,B ,A ,R , S).
+Leagues are denoted by letters (F, E, D, C, B, A, R, S).
 
 ## Features
 
